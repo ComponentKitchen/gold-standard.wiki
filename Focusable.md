@@ -14,23 +14,21 @@ All browsers support the use of Tab to navigate the keyboard focus forward throu
 Polymer({
 
   ready: function() {
-    if (this.getAttribute("tabIndex") == null) {
+    if (this.getAttribute('tabIndex') == null) {
       // No tabIndex specified; use default value.
-      this.tabIndex = -1;
+      this.tabIndex = 0;
     }
   }
   
 });
 ```
 
-## Setting tabIndex on an child element which isn't normally interactive
+## Setting tabIndex on an child element
 
     <template>
-      <div tabIndex="-1">
+      <div tabIndex="0">
         ...
       </div>
     </template>
 
-## Focus order
-
-If the component has multiple focusable elements, is the observed tab order reasonable?
+**Caution:** If you're creating an element that behaves like a button, you should most likely use a real `<button>` element instead of creating a `<div>` that tries to work like a button. A real HTML button automatically exhibits a wide range of abilities, including special support in assistive devices such as screen readers. Those abilities are all lost in simple attempts to reproduce button functionality with a `<div>`.

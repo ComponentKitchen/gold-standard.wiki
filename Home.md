@@ -32,6 +32,8 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 
 ✓ [[Focusable]] — If the component is interactive, can you navigate to the component with Tab and Shift+Tab? If the component has multiple focusable elements, is the observed tab order reasonable?
 
+✓ [[Focus Order]] — If the component contains has multiple focusable elements of its own, can you tab through them in a reasonable order?
+
 ✓ [[Aggregate Focus]] — If all elements with the component are accessible with the keyboard, does the component present itself as a single focusable element? Example: A dropdown combo box has both a text input portion and a dropdown button. These are typically independently focusable elements, but in the context of a combo box, the overall combo box should be presented as the focusable element.
 
 ✓ [[Focus Visible]] — Can you easily see when the component has focus?

@@ -8,10 +8,9 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 
 ## <a name="Loading"></a>Loading
 
-Item  | Description
-:---- | -----------
-Expressed dependencies | Does the component import or otherwise load all of its own dependencies?
-Load order independence | Can the component be loaded at any point? A component should avoid requiring that it be loaded at some particular point in the HTML source (“first”, “last”, etc.).
+✓ **Expressed dependencies** — Does the component import or otherwise load all of its own dependencies?
+
+✓ **Load order independence** — Can the component be loaded at any point? A component should avoid requiring that it be loaded at some particular point in the HTML source (“first”, “last”, etc.).
 
 
 ## <a name="Instantiation"></a>Instantiation
@@ -123,13 +122,7 @@ Base class | If the component is a special case of another component, does it ap
 Composition | Does the component appropriately delegate responsibilities to existing standard components when possible? That is, does it take advantage of existing implementations rather than reimplementing identical behavior?
 Subclassable | Is the component subclassable? E.g., does component logic take care to avoid assuming that the tag name for the component instance is the same as that of class defining the logic. (If a component `<foo-element>` has a method that assumes the tag name is always `<foo-element>`, that method will break in a subclass `<bar-element>`.)
 Overridable methods | Does the component provide internal (in spirit, “protected”) methods for key functionality, such that a subclass can override those methods to refine their behavior?
-
-
-
-## <a name="Development"></a>Development
-
-Item  | Description
-:---- | -----------
+**Development** |
 Purpose statement | Does the component’s header comment begin with a short (ideally, single sentence) statement of the component’s purpose.
 API documentation | Does the component’s document its public API (e.g., through jsDoc comments in the component source code)?
 Code style guide | Does the source code comply with a standard source code style guide (e.g., jQuery, Google)?

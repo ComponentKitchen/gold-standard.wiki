@@ -6,6 +6,8 @@
 
 All browsers support the use of Tab to navigate the keyboard focus forward through the document's tab order (and Shift+Tab to navigate backward through that order). It is often the case that a web component will automatically pick up reasoanble support for this, but you should be aware of some complexities.
 
+**Note:** This page is currently just a place for trying out the presentation of various kinds of recommendations. The topic of focusability is more complex than it seems, so the actual recommendations will take some time to pull together.
+
 ## Inheriting focusability
 
 ## Setting tabIndex on the overall component

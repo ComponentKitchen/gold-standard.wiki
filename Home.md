@@ -10,13 +10,15 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 
 ✓ [[Expressed Dependencies]] — Does the component import or otherwise load all of its own dependencies?
 
-✓ [[Load Order Independence]] — Can the component be loaded at any point? A component should avoid requiring that it be loaded at some particular point in the HTML source (“first”, “last”, etc.).
+✓ [[Load Order Independence]] — Can you load component at any point? A component should avoid requiring that you load it at some particular point in your HTML source (“first”, “last”, etc.).
+
+✓ [[Relative Paths]] — Are all paths relative to required resources (images, etc.) relative to the component source?
 
 
 
 ## <a name="Instantiation"></a>Instantiation
 
-✓ [[Host Independence]] — Can the component be used inside a wide range of host element types? It’s rare to find a component that should only ever be used inside of a particular host. Even a `<li>` found outside its normal `<ul>` or `<ol>` context will still render as a list item. At a minimum, a component that finds itself inside an unexpected host type should avoid throwing exceptions. Keep in mind that components can be subclassed, so even a compatible host could have an unexpected tag. (See Subclassing, below.)
+✓ [[Host Independence]] — Can you use the component inside a wide range of host element types? It’s rare to find a component that should only ever be used inside of a particular host. Even a `<li>` found outside its normal `<ul>` or `<ol>` context will still render as a list item. At a minimum, a component that finds itself inside an unexpected host type should avoid throwing exceptions. Keep in mind that components can be subclassed, so even a compatible host could have an unexpected tag. (See Subclassing, below.)
 
 ✓ [[Detached Instantiation]] — Can the component be instantiated without being part of the document?
 
@@ -67,7 +69,7 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 
 ✓ [[Content Changes]] — Will the component respond to runtime changes in its content (including reprojected content)?
 
-✓ [[Child Independence]] — Can the component be used with a wide range of child element types? It’s fine for a component to treat certain types of children specially (e.g., a `<select>` treats `<optgroup>` children differently than `<option>` children), but if a component treats all its children in the same general way, it’s preferable if children can be of any element type. Keep in mind that components can be subclassed, so avoid expressing an expectation that a child will always have a particular tag. (See Subclassing, below.)
+✓ [[Child Independence]] — Can you use the component with a wide range of child element types? It’s fine for a component to treat certain types of children specially (e.g., a `<select>` treats `<optgroup>` children differently than `<option>` children), but if a component treats all its children in the same general way, it’s preferable if children can be of any element type. Keep in mind that components can be subclassed, so avoid expressing an expectation that a child will always have a particular tag. (See Subclassing, below.)
 
 ✓ [[Auxiliary Content]] — Does the component permit the use of child elements that perform auxiliary functions? Such auxiliary content includes `<style>`, `<template>`, `<script>`, and `<link>` elements. [Need a complete list.] A component that wished to, for example, present a count of its visible children would want to avoid including auxiliary elements in its count.
 
@@ -93,13 +95,13 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 
 ✓ [[Default Size]] — If a component has no content, does it present itself at a reasonable default size?
 
-✓ [[Stretch to Fit]] — If the component is stretched (e.g., with absolute positioning or CSS flex), do its elements appropriately stretch as well?
+✓ [[Stretch to Fit]] — If you stretch the component (e.g., with absolute positioning or CSS flex), do its elements appropriately stretch as well?
 
 ✓ [[Automatic Positioning]] — Does the component automatically calculate positions for its elements? E.g., a dropdown menu button shouldn’t require you to manually specify the button’s height to position the menu in the standard dropdown position below the button.
 
 ✓ [[Child Positioning]] — Does the component allow child elements to be positioned within it? This typically requires that the parent of a `<content>` element have an explicit CSS position (“relative” or “absolute”) so that child elements can be positioned correctly without requiring use of a ::shadow or /deep/ selector.
 
-✓ [[Style Recalc]] — Can styles be applied to the element even after it’s been instantiated and attached? If not, and the component performs initial calculations based on its applied styles, does the component at least expose a method to do a recalc?
+✓ [[Style Recalc]] — Can you apply styles to a component instance even after it’s attached to the document? If not, and the component performs initial calculations based on its applied styles, does the component at least expose a method to do a recalc?
 
 ✓ [[Size Recalc]] — If the component manually positions any subelements according to its own size, does it appropriately recalc these positions when its own size changes?
 
@@ -115,7 +117,7 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 
 ✓ [[Required Properties]] — [A component may reasonably require that a certain set of properties be set in order to perform its core function. E.g., a google-sheets element requires an API key. A component should at least cope (not crash) if required properties are missing. What’s a reasonable recommendation for how to act: display a console warning, or display a warning message in the component itself?]
 
-✓ [[Exposed Methods]] — Can the host programmatically trigger all of the component’s key functionality through events, rather than relying on user interaction?
+✓ [[Exposed Methods]] — Can you programmatically trigger all of the component’s key functionality through events, rather than relying on user interaction?
 
 ✓ [[Exposed Events]] — Does the component raise events for all key points in its use?
 
@@ -141,9 +143,9 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 
 ✓ [[Localizable Strings]] — Can text presented by the component be replaced for use in other languages?
 
-✓ [[Date+Time Format]] — If the component accepts or renders dates and/or times, can the date/time format be changed?
+✓ [[Date+Time Format]] — If the component accepts or renders dates and/or times, can you change the date/time format?
 
-✓ [[Currency Format]] — If the component accepts or renders currency amounts, can the currency format be changed?
+✓ [[Currency Format]] — If the component accepts or renders currency amounts, can you change the currency format?
 
 ✓ [[Right-to-Left]] — Can the component be configured to flip its presentation for use in right-to-left languages like Arabic and Hebrew? [For these and many other localization questions, it’d be helpful to make recommendations for best practices.]
 
@@ -168,7 +170,5 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 ✓ [[Code Style Guide]] — Does the source code comply with a standard source code style guide (e.g., Google, jQuery)?
 
 ✓ [[Open License]] — If the component presents itself as open source, has it been assigned a standard form of a common open source license (Apache, BSD, MIT)?
-
-✓ [[Relative Paths]] — Are all paths relative to required resources (images, etc.) relative to the component source?
 
 ✓ [[Clean Console]] — Does the component avoid writing to the debug console unless specifically requested to do so?

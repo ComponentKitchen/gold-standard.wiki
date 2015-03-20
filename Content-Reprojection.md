@@ -9,7 +9,7 @@ Your component can find many more applications if the component itself can be in
 Example: As a trivial example, suppose you create a component that makes its content red:
 
 ```
-<polymer-element name="make-stuff-red" noscript>
+<!-- In a component called make-stuff-red -->
 <template>
 
   <style>
@@ -21,7 +21,6 @@ Example: As a trivial example, suppose you create a component that makes its con
   <content></content>
   
 </template>
-</polymer-element>
 ```
 
 You envision this component of your being used directly in HTML like so:
@@ -35,7 +34,7 @@ You envision this component of your being used directly in HTML like so:
 Now someone comes along who wants to develop a component that makes stuff red and bold. They see your component already takes care of making stuff red, so they decide to use your component *inside their component*:
 
 ```
-<polymer-element name="red-and-bold" noscript>
+<!-- In a component called red-and-bold -->
 <template>
 
   <style>
@@ -49,6 +48,5 @@ Now someone comes along who wants to develop a component that makes stuff red an
   </make-stuff-red>
   
 </template>
-</polymer-element>
 ```
 

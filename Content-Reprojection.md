@@ -10,17 +10,14 @@ Example: As a trivial example, suppose you create a component that makes its con
 
 ```
 <!-- In a component called make-stuff-red -->
-<template>
 
-  <style>
-  :host {
-    color: red;
-  }
-  </style>
-  
-  <content></content>
-  
-</template>
+<style>
+:host {
+  color: red;
+}
+</style>
+
+<content></content>  
 ```
 
 You envision this component of your being used directly in HTML like so:

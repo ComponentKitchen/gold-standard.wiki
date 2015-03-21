@@ -74,18 +74,31 @@ Now they use it so:
 </body>
 ```
 
-If you get the `count` value of this component, the answer is unexpected: it's always 1. That's because, in this situation, your count-children component always contains a single element — the `<content>` element defined by `<count-children-wrapped>`:
+If you get the `count` value of this component, the answer is unexpected: it's always 1. That's because, in this situation, your count-children component always contains a single element — the `<content>` element defined by `<count-paragraphs>`:
 
 ```
   <count-children id="counter">
-    <content></content>
+    <content select="p"></content>
   </count-children>
 ```
 
-So the answer of 1 here is technically correct, but probably not expected. Rather, the intention here was probably to have `<count-children>
+To `<count-children>`, the value of its `children` property is an element list containing just the `<content>` element. So the answer of 1 here is technically correct, but probably not expected. Rather, the intention here was probably to have `<count-children>` look inside the `<content>` element and count what it finds there. And if *that* content contains a `<content>` element, counting should probably continue going deeper.
 
-# Handling content reprojection
+# Traversing content
 
-For simple components like the examples above, the `<content>` element will automatically take care of handling reprojected content. However, if your component wants to do any processing of its child elements, it will need to account for the possibility that a child element could itself be a `<content>` element that will pick up reprojected content.
+What's really wanted is a way to traverse the complete set of children, including any degree of reprojection.
 
-Suppose your component wants to count
+```
+  # TODO: Verify that this works
+  get count() {
+    total = 0;
+    Array.prototype.forEach.call(this.children, function(child) {
+      if (child instanceof HTMLContentElement) {
+        count += child.getDistributedNotes().length;
+      } else {
+        count++;
+      }
+    });
+    return total;
+  }
+```

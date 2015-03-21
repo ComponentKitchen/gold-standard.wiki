@@ -8,7 +8,7 @@ Your component can find many more applications if the component itself can be in
 
 # Example
 
-As a trivial example, suppose you have a component that can return the number of elements it's currently displaying
+As a trivial example, suppose you have a component that can return the number of top-level children it's currently displaying:
 
 ```
 <polymer-element name="count-children">
@@ -74,7 +74,7 @@ Now they use it so:
 </body>
 ```
 
-If you get the `count` value of this component, the answer is unexpected: it's always 1. That's because, in this situation, your count-children component always contains a single element — the `<content>` element defined by `<count-paragraphs>`:
+If you get the `count` value of this component, the answer is unexpected: it's always 1. That's because, in this situation, your count-children component always contains a single element: the `<content>` element defined by `<count-paragraphs>`.
 
 ```
   <count-children id="counter">

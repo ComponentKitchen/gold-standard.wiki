@@ -40,23 +40,24 @@ You envision this component of your being used directly in HTML like so:
 </body>
 ```
 
-Now someone comes along who wants to develop a component that incorporates your child-counting component. They use your component *inside their component* to count both some stock child elements, plus any content put inside their component.
+When you get the `child` value of this instance, it will return the value 3, because the instance has three childen.
+
+Now someone comes along who wants to develop a component that incorporates your child-counting component. They use your component *inside their component* to count only paragraph children.
 
 ```
-<polymer-element name="count-children-plus"
+<polymer-element name="count-paragraphs">
 <template>
-
-  <style>
-  :host {
-    font-weight: bold;
-  }
-  </style>
-  
-  <make-stuff-red>
-    <content></content>
-  </make-stuff-red>
-  
+  <count-children id="counter">
+    <content select="p"></content>
+  </count-children>
 </template>
+<script>
+Polymer({
+  get count() {
+    return this.$.counter.count;
+  }
+});
+</script>
 <polymer-element>
 ```
 
@@ -64,11 +65,24 @@ Now they use it so:
 
 ```
 <body>
-  <red-and-bold>I'm red and bold</red-and-bold>
+  <count-paragraphs>
+    <h1>A heading</h1>
+    <p>Paragraph one</p>
+    <p>Paragraph two</p>
+    <p>Paragraph three</p>
+  </count-paragraphs>
 </body>
 ```
 
-This text, "I'm red and bold", will be *projected* (picked up) by the `<content>` element inside `<red-and-bold>`. Because that `<content>` element sits inside of an instance of `<make-stuff-red>`, the text will then be *reprojected* to the `<content>` element inside of `<make-stuff-red>`. The result will be text that is both red and bold.
+If you get the `count` value of this component, the answer is unexpected: it's always 1. That's because, in this situation, your count-children component always contains a single element — the `<content>` element defined by `<count-children-wrapped>`:
+
+```
+  <count-children id="counter">
+    <content></content>
+  </count-children>
+```
+
+So the answer of 1 here is technically correct, but probably not expected. Rather, the intention here was probably to have `<count-children>
 
 # Handling content reprojection
 

@@ -34,3 +34,7 @@ Polymer({
     </template>
 
 **Caution:** If you're creating an element that behaves like a button, you should most likely use a real `<button>` element instead of creating a `<div>` that tries to work like a button. A real HTML button automatically exhibits a wide range of abilities, including special support in assistive devices such as screen readers. Those abilities are all lost in simple attempts to reproduce button functionality with a `<div>`.
+
+## Establishing an internal tab order for a component with multiple input elements
+
+If the component contains has multiple focusable elements of its own, can you tab through them in a reasonable order?

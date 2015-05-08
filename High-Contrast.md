@@ -2,7 +2,7 @@
 
 # ✓ High Contrast
 
-* Is the component is perceivable and usable when High Contrast Mode is enabled?*
+*Is the component is perceivable and usable when High Contrast Mode is enabled?*
 
 [This article is not yet complete.]
 

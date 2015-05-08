@@ -34,9 +34,9 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 
 ✓ [[Focusable]] — If the component is interactive, can you navigate through the component with Tab and Shift+Tab?
 
-✓ [[Aggregate Focus]] — If all elements with the component are accessible with the keyboard, does the component present itself as a single focusable element? Example: A dropdown combo box has both a text input portion and a dropdown button. These are typically independently focusable elements, but in the context of a combo box, the overall combo box should be presented as the focusable element.
-
 ✓ [[Focus Visible]] — Can you easily see when the component has focus?
+
+✓ [[Aggregate Focus]] — If all elements with the component are accessible with the keyboard, does the component present itself as a single focusable element? Example: A dropdown combo box has both a text input portion and a dropdown button. These are typically independently focusable elements, but in the context of a combo box, the overall combo box should be presented as the focusable element.
 
 ✓ [[Keyboard Support]] — Can you use the basic aspects of component exclusively with the keyboard?
 

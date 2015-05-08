@@ -21,7 +21,7 @@ Polymer({
       this.tabIndex = 0;
     }
   }
-  
+
 });
 ```
 

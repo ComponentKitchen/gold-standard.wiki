@@ -44,7 +44,7 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 
 ✓ [[Keyboard Locality]] — By default, does the component only respond to keys pressed while the keyboard has focus? (Unless a component’s main purpose is to add global keyboard shortcuts, by default, a component shouldn’t automatically handle keys pressed while other elements have focus.)
 
-✓ [[Labels]] — If the component has subelements that do not have visible text labels, do those subelements expose a text label via aria-label or aria-labelled by?
+✓ [[Labels]] — Are the component's significant elements labeled such that a user relying on an assistive device can understand what those elements are for??
 
 ✓ [[ARIA Role]] — Does the component apply ARIA roles to its elements to ensure they are accessible?
 

@@ -48,10 +48,14 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 
 ✓ [[Sufficient Contrast]] — Are labels, icons, etc. perceivable and usable by low vision users?
 
-✓ [[Redundant Color]] — When the component uses color to communicate information, does it also provide the same information in another way?
+✓ [[Redundant Color]] — When the component uses color to communicate information, does it also provide the same information another way?
+
+✓ [[Redundant Sound]] — When the component uses sound to communicate information,
+does it also provide the same information another way?
 
 ✓ [[High Contrast]] — Is the component is perceivable and usable when High Contrast Mode is enabled?
 
+✓ [[Magnification]] — Does the component render correctly when magnified?
 
 
 

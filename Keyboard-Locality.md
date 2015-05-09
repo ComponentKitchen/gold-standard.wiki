@@ -2,7 +2,7 @@
 
 # ✓ Keyboard Locality
 
-*By default, does the component only respond to keys pressed while the keyboard has focus?*
+*By default, does the component only respond to keys when it has the keyboard focus?*
 
 [This article is not yet complete.]
 

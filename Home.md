@@ -40,7 +40,7 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 
 ✓ [[Keyboard Support]] — Can you use the basic aspects of component exclusively with the keyboard?
 
-✓ [[Keyboard Locality]] — By default, does the component only respond to keys pressed while the keyboard has focus? (Unless a component’s main purpose is to add global keyboard shortcuts, by default, a component shouldn’t automatically handle keys pressed while other elements have focus.)
+✓ [[Keyboard Locality]] — By default, does the component only respond to keys pressed while the keyboard has focus?
 
 ✓ [[Labels]] — Are the component's significant elements labeled such that a user relying on an assistive device can understand what those elements are for?
 
@@ -48,11 +48,11 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 
 ✓ [[UI States]] — Does the component expose its UI states and properties through accessibility APIs?
 
-✓ [[Sufficient Contrast]] — Is the component label/description/icon perceivable and usable for low vision users? (Use a color contrast checker.)
+✓ [[Sufficient Contrast]] — Are labels, icons, etc. perceivable and usable by low vision users?
 
-✓ [[Redundant Color]] — When the component uses color to communicate information (e.g., status), does it also provide the same information in another way (text)?
+✓ [[Redundant Color]] — When the component uses color to communicate information, does it also provide the same information in another way?
 
-✓ [[High Contrast]] — Is the component is perceivable and usable when High Contrast Mode is enabled (e.g. Windows HC mode)?
+✓ [[High Contrast]] — Is the component is perceivable and usable when High Contrast Mode is enabled?
 
 
 

@@ -40,7 +40,7 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 
 ✓ [[Keyboard Support]] — Can you use the basic aspects of component exclusively with the keyboard?
 
-✓ [[Keyboard Locality]] — By default, does the component only respond to keys pressed while the keyboard has focus?
+✓ [[Keyboard Locality]] — By default, does the component only respond to keys when it has the keyboard focus?
 
 ✓ [[Labels]] — Are the component's significant elements labeled such that a user relying on an assistive device can understand what those elements are for?
 

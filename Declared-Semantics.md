@@ -5,3 +5,6 @@
 *Does the component declare its semantics through ARIA roles, states, and properties?*
 
 [This article is not yet complete.]
+
+* [ARIA Roles Model](http://www.w3.org/TR/wai-aria/roles)
+* [ARIA States and Properties](http://www.w3.org/TR/wai-aria/states_and_properties)

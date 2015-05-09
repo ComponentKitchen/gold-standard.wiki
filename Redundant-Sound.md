@@ -5,3 +5,5 @@
 *When the component uses sound to communicate information, does it also provide the same information another way?*
 
 [This article is not yet complete.]
+
+* Can audio be paused, stopped, or the volume turned down?

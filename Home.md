@@ -44,9 +44,7 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 
 ✓ [[Labels]] — Are the component's significant elements labeled such that a user relying on an assistive device can understand what those elements are for?
 
-✓ [[ARIA Role]] — Does the component apply ARIA roles to its elements to ensure they are accessible?
-
-✓ [[UI States]] — Does the component expose its UI states and properties through accessibility APIs?
+✓ [[Declared Semantics]] — Does the component declare its semantics through ARIA roles, states, and properties?
 
 ✓ [[Sufficient Contrast]] — Are labels, icons, etc. perceivable and usable by low vision users?
 

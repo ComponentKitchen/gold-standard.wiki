@@ -2,7 +2,7 @@
 
 # ✓ Sufficient Contrast
 
-*Is the component label/description/icon perceivable and usable for low vision users?*
+*Are labels, icons, etc. perceivable and usable by low vision users?*
 
 [This article is not yet complete.]
 

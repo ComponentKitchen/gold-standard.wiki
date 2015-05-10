@@ -53,7 +53,7 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 ✓ [[Redundant Sound]] — When the component uses sound to communicate information,
 does it also provide the same information another way?
 
-✓ [[High Contrast]] — Is the component is perceivable and usable when High Contrast Mode is enabled?
+✓ [[High Contrast]] — Is the component perceivable and usable when High Contrast Mode is enabled?
 
 ✓ [[Magnification]] — Does the component render correctly when magnified?
 

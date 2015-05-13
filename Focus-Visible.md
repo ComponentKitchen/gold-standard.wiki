@@ -4,4 +4,4 @@
 
 *Can you easily see when the component has focus?*
 
-[This article is not yet complete.]
+[This article is a stub, and is not yet complete.]

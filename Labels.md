@@ -5,7 +5,7 @@
 *Are the component's significant elements labeled such that a user relying on an
 assistive device can understand what those elements are for?*
 
-[This article is not yet complete.]
+[This article is a stub, and is not yet complete.]
 
 A sighted user may be able to immediately perceive the purpose a component's
 various elements from their visual arrangement and appearance, but a user with a

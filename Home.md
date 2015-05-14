@@ -120,7 +120,7 @@ be set unless absolutely necessary?
 
 ✓ [[Exposed Events]] — Does the component raise events for all key points in its use?
 
-✓ [[Documented API]] — Does the component’s document its public API?
+✓ [[Documented API]] — Does the component document its public API?
 
 
 

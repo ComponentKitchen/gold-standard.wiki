@@ -85,8 +85,6 @@ does it also provide the same information another way? ![This checklist item sup
 
 ✓ [[Size to Content]] — Does the component automatically size itself to contain its content by default?
 
-✓ [[Default Size]] — If a component has no content, does it present itself at a reasonable default size?
-
 ✓ [[Stretch to Fit]] — If you stretch the component (e.g., with absolute positioning or CSS flex), do its elements appropriately stretch as well?
 
 ✓ [[Sufficient Contrast]] — Are labels, icons, etc. perceivable and usable by low vision users? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)

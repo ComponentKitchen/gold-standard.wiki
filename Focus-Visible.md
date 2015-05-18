@@ -1,4 +1,4 @@
-[Checklist](Home) &raquo; [Accessibility](Home#Accessibility)
+[Checklist](Home) &raquo; [Input and Output](Home#Input and Output)
 
 # ✓ Focus Visible
 

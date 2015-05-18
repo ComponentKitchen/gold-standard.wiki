@@ -1,4 +1,4 @@
-[Checklist](Home) &raquo; [Instantiation](Home#Instantiation)
+[Checklist](Home) &raquo; [DOM Presence](Home#DOM Presence)
 
 # ✓ Host Independence
 

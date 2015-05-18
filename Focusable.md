@@ -41,6 +41,8 @@ Polymer({
 
 If the component contains has multiple focusable elements of its own, can you tab through them in a reasonable order?
 
+* Current discussion: Also see this [Tab Focus Navigation Explainer](https://docs.google.com/document/d/1k93Ez6yNSyWQDtGjdJJqTBPmljk9l2WS3JTe5OHHB50/edit#heading=h.qjtlohzbc5ms).
+
 ## Components with multiple input elements that present an aggregate focus
 
 If all elements with the component are accessible with the keyboard, does the component present itself as a single focusable element?

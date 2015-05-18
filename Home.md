@@ -56,11 +56,9 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 
 ## <a name="Input and Output"></a>Input and Output
 
-✓ [[Focusable]] — If the component is interactive, can you navigate through the component with Tab and Shift+Tab? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
+✓ [[Focusable]] — If the component is interactive, can you navigate through it naturally with Tab and Shift+Tab? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
 
 ✓ [[Focus Visible]] — Can you easily see when the component has focus? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
-
-✓ [[Aggregate Focus]] — If all elements with the component are accessible with the keyboard, does the component present itself as a single focusable element? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
 
 ✓ [[Keyboard Support]] — Can you use the basic aspects of component exclusively with the keyboard? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
 

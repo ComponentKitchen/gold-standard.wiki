@@ -166,7 +166,7 @@ be set unless absolutely necessary?
 
 ✓ [[Purpose Statement]] — Does the component’s header comment begin with a short (ideally, single sentence) statement of the component’s purpose?
 
-✓ [[Code Style]] — Does the source code comply with a standard source code style guide?
+✓ [[Code Style Guide]] — Does the source code comply with a standard source code style guide?
 
 ✓ [[Open License]] — If the component presents itself as open source, has it been assigned a standard form of a common open source license?
 

@@ -10,15 +10,23 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 
 ✓ [[Expressed Dependencies]] — Does the component import or otherwise load all of its own dependencies?
 
-✓ [[Load Order Independence]] — Can you load component at any point?
+✓ [[Load Order Independence]] — Can you load the component at any point?
 
 ✓ [[Relative Paths]] — Are all paths relative to required resources (images, etc.) relative to the component source?
 
 
 
-## <a name="Instantiation"></a>Instantiation
+## <a name="DOM Participation"></a>DOM Participation
+
+✓ [[Plain Tag]] — Can you instantiate the component with just a plain tag, e.g., `<my-element>`?
 
 ✓ [[Host Independence]] — Can you use the component inside a wide range of host element types?
+
+✓ [[Declared Semantics]] — Does the component declare its semantics through ARIA roles, states, and properties? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
+
+✓ [[Labels]] — Are the component's significant elements labeled such that a user relying on an assistive device can understand what those elements are for? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
+
+✓ [[Local Effects]] — Does the component limit its effects to itself (or a designated target element)?
 
 ✓ [[Detached Instantiation]] — Can the component be instantiated without being part of the document?
 
@@ -26,42 +34,9 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 
 ✓ [[Reattachment]] — Can a detached component be added back to the page?
 
-✓ [[Local Effects]] — Does the component limit its effects to itself (or a designated target element)?
-
-
-
-## <a name="Accessibility"></a>Accessibility
-
-✓ [[Focusable]] — If the component is interactive, can you navigate through the component with Tab and Shift+Tab? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
-
-✓ [[Focus Visible]] — Can you easily see when the component has focus? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
-
-✓ [[Aggregate Focus]] — If all elements with the component are accessible with the keyboard, does the component present itself as a single focusable element? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
-
-✓ [[Keyboard Support]] — Can you use the basic aspects of component exclusively with the keyboard? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
-
-✓ [[Keyboard Locality]] — By default, does the component only respond to keys when it has the keyboard focus? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
-
-✓ [[Labels]] — Are the component's significant elements labeled such that a user relying on an assistive device can understand what those elements are for? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
-
-✓ [[Declared Semantics]] — Does the component declare its semantics through ARIA roles, states, and properties? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
-
-✓ [[Sufficient Contrast]] — Are labels, icons, etc. perceivable and usable by low vision users? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
-
-✓ [[Redundant Color]] — When the component uses color to communicate information, does it also provide the same information another way? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
-
-✓ [[Redundant Sound]] — When the component uses sound to communicate information,
-does it also provide the same information another way? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
-
-✓ [[High Contrast]] — Is the component perceivable and usable when High Contrast Mode is enabled? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
-
-✓ [[Magnification]] — Does the component render correctly when magnified? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
-
 
 
 ## <a name="Content"></a>Content
-
-✓ [[Plain Tag]] — Can you instantiate the component with just a plain tag, e.g., `<my-element>`?
 
 ✓ [[Children Visible]] — If the component is visible and given an initial set of children, are those children visible without any attributes, methods, event handlers, or styles required?
 
@@ -77,6 +52,23 @@ does it also provide the same information another way? ![This checklist item sup
 
 
 
+## <a name="Input and Output"></a>Input and Output
+
+✓ [[Focusable]] — If the component is interactive, can you navigate through the component with Tab and Shift+Tab? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
+
+✓ [[Focus Visible]] — Can you easily see when the component has focus? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
+
+✓ [[Aggregate Focus]] — If all elements with the component are accessible with the keyboard, does the component present itself as a single focusable element? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
+
+✓ [[Keyboard Support]] — Can you use the basic aspects of component exclusively with the keyboard? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
+
+✓ [[Keyboard Locality]] — By default, does the component only respond to keys when it has the keyboard focus? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
+
+✓ [[Redundant Sound]] — If the component uses sound to communicate information,
+does it also provide the same information another way? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
+
+
+
 ## <a name="Styling"></a>Styling
 
 ✓ [[Presentable]] — If the component is instantiated with no explicit styling, is it reasonably attractive, such that someone could feel comfortable presenting it as is?
@@ -89,21 +81,29 @@ does it also provide the same information another way? ![This checklist item sup
 
 ✓ [[Default Colors]] — By default, does the component make use of the inherited forecolor and backcolor?
 
+✓ [[Redundant Color]] — If the component uses color to communicate information, does it also provide the same information another way? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
+
 ✓ [[Size to Content]] — Does the component automatically size itself to contain its content by default?
 
 ✓ [[Default Size]] — If a component has no content, does it present itself at a reasonable default size?
 
 ✓ [[Stretch to Fit]] — If you stretch the component (e.g., with absolute positioning or CSS flex), do its elements appropriately stretch as well?
 
+✓ [[Sufficient Contrast]] — Are labels, icons, etc. perceivable and usable by low vision users? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
+
+✓ [[High Contrast]] — Is the component perceivable and usable when High Contrast Mode is enabled? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
+
 ✓ [[Automatic Positioning]] — Does the component automatically calculate positions for its elements?
 
-✓ [[Child Positioning]] — Does the component allow child elements to be positioned within it?
+✓ [[Child Positioning]] — Can child elements be positioned relative to their container within the component?
+
+✓ [[Responsive]] — Does the component scale well to standard mobile, tablet, and desktop screen sizes?
+
+✓ [[Magnification]] — Does the component render correctly when magnified? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
 
 ✓ [[Style Recalc]] — Can you apply styles to a component instance even after it’s attached to the document?
 
-✓ [[Size Recalc]] — If the component manually positions any subelements according to its own size, does it appropriately recalc these positions when its own size changes?
-
-✓ [[Responsive]] — Does the component scale well to standard mobile, tablet, and desktop screen sizes?
+✓ [[Size Recalc]] — If the component manually positions any subelements relative to its own size, does it appropriately recalc these positions when its own size changes?
 
 
 
@@ -173,6 +173,6 @@ be set unless absolutely necessary?
 ✓ [[Clean Console]] — Does the component avoid writing to the debug console unless specifically requested to do so?
 
 
-## Accessibility
+## <a name="Accessibility"></a>Accessibility
 
-![Universal Access icon](./resources/Universal Access Icon.png) The marked checklist items support universal accessibility. This not only allows users with disabilities (visual, motor, etc.) to use all aspects of an application, but also benefits the general user population ( desktop users with a keyboard, people in situations where it is difficult to read the display, and so on).
+![Universal Access icon](./resources/Universal Access Icon.png) The marked checklist items are particularly important for supporting universal accessibility. This not only allows users with disabilities (visual, motor, etc.) to use all aspects of an application, but also benefits the general user population (desktop users with a keyboard, people in situations where it is difficult to read the display, and so on).

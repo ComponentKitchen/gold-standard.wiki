@@ -32,30 +32,30 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 
 ## <a name="Accessibility"></a>Accessibility
 
-✓ [[Focusable]] — If the component is interactive, can you navigate through the component with Tab and Shift+Tab?
+✓ [[Focusable]] — If the component is interactive, can you navigate through the component with Tab and Shift+Tab? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
 
-✓ [[Focus Visible]] — Can you easily see when the component has focus?
+✓ [[Focus Visible]] — Can you easily see when the component has focus? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
 
-✓ [[Aggregate Focus]] — If all elements with the component are accessible with the keyboard, does the component present itself as a single focusable element?
+✓ [[Aggregate Focus]] — If all elements with the component are accessible with the keyboard, does the component present itself as a single focusable element? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
 
-✓ [[Keyboard Support]] — Can you use the basic aspects of component exclusively with the keyboard?
+✓ [[Keyboard Support]] — Can you use the basic aspects of component exclusively with the keyboard? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
 
-✓ [[Keyboard Locality]] — By default, does the component only respond to keys when it has the keyboard focus?
+✓ [[Keyboard Locality]] — By default, does the component only respond to keys when it has the keyboard focus? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
 
-✓ [[Labels]] — Are the component's significant elements labeled such that a user relying on an assistive device can understand what those elements are for?
+✓ [[Labels]] — Are the component's significant elements labeled such that a user relying on an assistive device can understand what those elements are for? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
 
-✓ [[Declared Semantics]] — Does the component declare its semantics through ARIA roles, states, and properties?
+✓ [[Declared Semantics]] — Does the component declare its semantics through ARIA roles, states, and properties? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
 
-✓ [[Sufficient Contrast]] — Are labels, icons, etc. perceivable and usable by low vision users?
+✓ [[Sufficient Contrast]] — Are labels, icons, etc. perceivable and usable by low vision users? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
 
-✓ [[Redundant Color]] — When the component uses color to communicate information, does it also provide the same information another way?
+✓ [[Redundant Color]] — When the component uses color to communicate information, does it also provide the same information another way? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
 
 ✓ [[Redundant Sound]] — When the component uses sound to communicate information,
-does it also provide the same information another way?
+does it also provide the same information another way? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
 
-✓ [[High Contrast]] — Is the component perceivable and usable when High Contrast Mode is enabled?
+✓ [[High Contrast]] — Is the component perceivable and usable when High Contrast Mode is enabled? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
 
-✓ [[Magnification]] — Does the component render correctly when magnified?
+✓ [[Magnification]] — Does the component render correctly when magnified? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
 
 
 
@@ -171,3 +171,8 @@ be set unless absolutely necessary?
 ✓ [[Open License]] — If the component presents itself as open source, has it been assigned a standard form of a common open source license?
 
 ✓ [[Clean Console]] — Does the component avoid writing to the debug console unless specifically requested to do so?
+
+
+## Accessibility
+
+![Universal Access icon](./resources/Universal Access Icon.png) The marked checklist items support universal accessibility. This not only allows users with disabilities (visual, motor, etc.) to use all aspects of an application, but also benefits the general user population ( desktop users with a keyboard, people in situations where it is difficult to read the display, and so on).

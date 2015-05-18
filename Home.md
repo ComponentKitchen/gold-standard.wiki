@@ -22,11 +22,11 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 
 ✓ [[Host Independence]] — Can you use the component inside a wide range of host element types?
 
-✓ [[Declared Semantics]] — Does the component declare its semantics through ARIA roles, states, and properties? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
+✓ [[Declared Semantics]] — Does the component declare its semantics through ARIA roles, states, and properties? ![This checklist item supports universal accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
 
-✓ [[Meaningful Structure]] — Does the component's DOM structure reflect the meaningful relationship between elements, such that those relationships are clear to a user relying on an assistive device? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
+✓ [[Meaningful Structure]] — Does the component's DOM structure reflect the meaningful relationship between elements, such that those relationships are clear to a user relying on an assistive device? ![This checklist item supports universal accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
 
-✓ [[Labels]] — Are the component's significant elements labeled such that a user relying on an assistive device can understand what those elements are for? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
+✓ [[Labels]] — Are the component's significant elements labeled such that a user relying on an assistive device can understand what those elements are for? ![This checklist item supports universal accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
 
 ✓ [[Local Effects]] — Does the component limit its effects to itself (or a designated target element)?
 
@@ -56,16 +56,16 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 
 ## <a name="Input and Output"></a>Input and Output
 
-✓ [[Focusable]] — If the component is interactive, can you navigate through it naturally with Tab and Shift+Tab? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
+✓ [[Focusable]] — If the component is interactive, can you navigate through it naturally with Tab and Shift+Tab? ![This checklist item supports universal accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
 
-✓ [[Focus Visible]] — Can you easily see when the component has focus? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
+✓ [[Focus Visible]] — Can you easily see when the component has focus? ![This checklist item supports universal accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
 
-✓ [[Keyboard Support]] — Can you use the basic aspects of component exclusively with the keyboard? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
+✓ [[Keyboard Support]] — Can you use the basic aspects of component exclusively with the keyboard? ![This checklist item supports universal accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
 
-✓ [[Keyboard Locality]] — By default, does the component only respond to keys when it has the keyboard focus? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
+✓ [[Keyboard Locality]] — By default, does the component only respond to keys when it has the keyboard focus? ![This checklist item supports universal accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
 
 ✓ [[Redundant Sound]] — If the component uses sound to communicate information,
-does it also provide the same information another way? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
+does it also provide the same information another way? ![This checklist item supports universal accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
 
 
 
@@ -81,15 +81,15 @@ does it also provide the same information another way? ![This checklist item sup
 
 ✓ [[Default Colors]] — By default, does the component make use of the inherited forecolor and backcolor?
 
-✓ [[Redundant Color]] — If the component uses color to communicate information, does it also provide the same information another way? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
+✓ [[Redundant Color]] — If the component uses color to communicate information, does it also provide the same information another way? ![This checklist item supports universal accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
 
 ✓ [[Size to Content]] — Does the component automatically size itself to contain its content by default?
 
 ✓ [[Stretch to Fit]] — If you stretch the component (e.g., with absolute positioning or CSS flex), do its elements appropriately stretch as well?
 
-✓ [[Sufficient Contrast]] — Are labels, icons, etc. perceivable and usable by low vision users? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
+✓ [[Sufficient Contrast]] — Are labels, icons, etc. perceivable and usable by low vision users? ![This checklist item supports universal accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
 
-✓ [[High Contrast]] — Is the component perceivable and usable when High Contrast Mode is enabled? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
+✓ [[High Contrast]] — Is the component perceivable and usable when High Contrast Mode is enabled? ![This checklist item supports universal accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
 
 ✓ [[Automatic Positioning]] — Does the component automatically calculate positions for its elements?
 
@@ -97,7 +97,7 @@ does it also provide the same information another way? ![This checklist item sup
 
 ✓ [[Responsive]] — Does the component scale well to standard mobile, tablet, and desktop screen sizes?
 
-✓ [[Magnification]] — Does the component render correctly when magnified? ![This checklist item supports universal accessibility](./resources/Universal Access Icon.png)
+✓ [[Magnification]] — Does the component render correctly when magnified? ![This checklist item supports universal accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
 
 ✓ [[Style Recalc]] — Can you apply styles to a component instance even after it’s attached to the document?
 
@@ -173,4 +173,4 @@ be set unless absolutely necessary?
 
 ## <a name="Accessibility"></a>Accessibility
 
-![Universal Access icon](./resources/Universal Access Icon.png) The checklist items marked with the person icon are particularly important for universal accessibility. These items not only allow users with disabilities (visual, motor, etc.) to use all aspects of an application, but also benefit the general user population in a variety of common situations: where a keyboard is preferred, where it is difficult to read the display, where it is too loud to hear audio, etc.
+![Universal Access icon](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png) The checklist items marked with the person icon are particularly important for universal accessibility. These items not only allow users with disabilities (visual, motor, etc.) to use all aspects of an application, but also benefit the general user population in a variety of common situations: where a keyboard is preferred, where it is difficult to read the display, where it is too loud to hear audio, etc.

@@ -16,7 +16,7 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 
 
 
-## <a name="DOM Participation"></a>DOM Participation
+## <a name="DOM Presence"></a>DOM Presence
 
 ✓ [[Plain Tag]] — Can you instantiate the component with just a plain tag, e.g., `<my-element>`?
 

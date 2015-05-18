@@ -175,4 +175,4 @@ be set unless absolutely necessary?
 
 ## <a name="Accessibility"></a>Accessibility
 
-![Universal Access icon](./resources/Universal Access Icon.png) The marked checklist items are particularly important for supporting universal accessibility. This not only allows users with disabilities (visual, motor, etc.) to use all aspects of an application, but also benefits the general user population (desktop users with a keyboard, people in situations where it is difficult to read the display, and so on).
+![Universal Access icon](./resources/Universal Access Icon.png) The checklist items marked with the person icon are particularly important for universal accessibility. These items not only allow users with disabilities (visual, motor, etc.) to use all aspects of an application, but also benefit the general user population in a variety of common situations: where a keyboard is preferred, where it is difficult to read the display, where it is too loud to hear audio, etc.

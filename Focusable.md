@@ -8,6 +8,8 @@ All browsers support the use of Tab to navigate the keyboard focus forward throu
 
 **Note:** This page is currently just a place for trying out the presentation of various kinds of recommendations. The topic of focusability is more complex than it seems, so the actual recommendations will take some time to pull together.
 
+* Avoid moving focus automatically. Example: when the user has typed a certain number of digits in a phone number field, automatically moving them to the next field. This is very often more confusing to users than helpful. It makes such fields difficult to navigate through and edit later. Finally, moving the focus automatically is problematic for people relying on assistive technologies such as screen readers, who are not expecting the focus to move on its own.
+
 ## Inheriting focusability
 
 ## Setting tabIndex on the overall component

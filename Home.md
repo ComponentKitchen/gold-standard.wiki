@@ -170,6 +170,7 @@ be set unless absolutely necessary?
 
 ✓ [[Clean Console]] — Does the component avoid writing to the debug console unless specifically requested to do so?
 
+✓ [[Prefixed Name]] — Does the component have a name prefixed with a project name, element collection name, organization, or something with semantic meaning?
 
 ## <a name="Accessibility"></a>Accessibility
 

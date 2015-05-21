@@ -2,7 +2,8 @@
 
 # ✓ Declared Semantics
 
-*Does the component declare its semantics through ARIA roles, states, and properties?*
+*Does the component expose its semantics by wrapping/extending a native element,
+or using ARIA roles, states, and properties?*
 
 [This article is a stub, and is not yet complete.]
 

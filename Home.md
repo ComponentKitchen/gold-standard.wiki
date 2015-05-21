@@ -22,7 +22,7 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 
 ✓ [[Host Independence]] — Can you use the component inside a wide range of host element types?
 
-✓ [[Declared Semantics]] — Does the component declare its semantics through ARIA roles, states, and properties? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
+✓ [[Declared Semantics]] — Does the component expose its semantics by wrapping/extending a native element, or using ARIA roles, states, and properties? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
 
 ✓ [[Meaningful Structure]] — Does the component's DOM structure reflect the meaningful relationship between elements, such that those relationships are clear to a user relying on an assistive device? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
 
@@ -56,13 +56,9 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 
 ## <a name="Input and Output"></a>Input and Output
 
-✓ [[Focusable]] — If the component is interactive, can you navigate through it naturally with Tab and Shift+Tab? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
-
-✓ [[Focus Visible]] — Can you easily see when the component has focus? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
+✓ [[Focusable]] — If the component is interactive, can you navigate to/through it with Tab and Shift+Tab? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
 
 ✓ [[Keyboard Support]] — Can you use the basic aspects of component exclusively with the keyboard? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
-
-✓ [[Keyboard Locality]] — By default, does the component only respond to keys when it has the keyboard focus? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
 
 ✓ [[Redundant Sound]] — If the component uses sound to communicate information,
 does it also provide the same information another way? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
@@ -80,6 +76,8 @@ does it also provide the same information another way? ![Accessibility](https://
 ✓ [[Default Font]] — By default, does the component use the inherited font face, size, style, and weight?
 
 ✓ [[Default Colors]] — By default, does the component make use of the inherited forecolor and backcolor?
+
+✓ [[Focus Visible]] — Can you easily see when the component has focus? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
 
 ✓ [[Redundant Color]] — If the component uses color to communicate information, does it also provide the same information another way? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
 

@@ -1,4 +1,4 @@
-[Checklist](Home) &raquo; [Input and Output](Home#Input and Output)
+[Checklist](Home) &raquo; [Interaction](Home#Interaction)
 
 # ✓ Keyboard Support
 

@@ -54,7 +54,7 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 
 
 
-## <a name="Input and Output"></a>Input and Output
+## <a name="Interaction"></a>Interaction
 
 ✓ [[Focusable]] — If the component is interactive, can you navigate to/through it with Tab and Shift+Tab? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
 

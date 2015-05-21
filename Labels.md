@@ -14,6 +14,11 @@ navigate the user interface.
 
 * If the component has elements that do not have visible text labels, do those
 elements expose a text label via aria-label or aria-labelled by?
+
+* If the component's presentation is primarily visual (it renders an image,
+  or some other graphical elements without text), does the component define an
+  `alt` attribute?
+
 * Can a developer override default labels with labels more appropriate to the
 context of their application? When you're creating a component for use in a wide
 range of applications, you may be force to use fairly generic text ("People") to

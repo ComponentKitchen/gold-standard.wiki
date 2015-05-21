@@ -170,6 +170,8 @@ be set unless absolutely necessary?
 
 ✓ [[Prefixed Name]] — Does the component have a name prefixed with a project name, element collection name, organization, or something with semantic meaning?
 
+
+
 ## <a name="Accessibility"></a>Accessibility
 
 ![Universal Access icon](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png) The checklist items marked with the person icon are particularly important for universal accessibility. These items not only allow users with disabilities (visual, motor, etc.) to use all aspects of an application, but also benefit the general user population in a variety of common situations: where a keyboard is preferred, where it is difficult to read the display, where it is too loud to hear audio, etc.

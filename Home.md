@@ -18,7 +18,7 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 
 ## <a name="DOM Presence"></a>DOM Presence
 
-✓ [[Plain Tag]] — Can you instantiate the component with just a plain tag, e.g., `<my-element>`?
+✓ [[Plain Tag]] — Can you instantiate the component with just a plain tag (`<my-element>`) or a standard tag with an `is` attribute (`<button is="my-element">`)?
 
 ✓ [[Host Independence]] — Can you use the component inside a wide range of host element types?
 

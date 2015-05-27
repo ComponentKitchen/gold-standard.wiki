@@ -2,7 +2,7 @@
 
 # ✓ Plain Tag
 
-*Can you instantiate the component with just a plain tag (`<my-element>`) or a standard tag with an `is` attribute (`<button is="my-element">`)?*
+*Can you instantiate the component with just a plain tag (`<my-element>`) or a standard tag with an `is` attribute (`<input is="my-element">`)?*
 
 [This article is a stub, and is not yet complete.]
 

@@ -105,70 +105,70 @@ does it also provide the same information another way? ![Accessibility](https://
 
 ## <a name="API"></a>API
 
-✓ [[Member Order Independence]] — Can you set or invoke the component’s attributes, properties, and methods in any order?
+✓ [Member Order Independence](Member-Order-Independence) — Can you set or invoke the component’s attributes, properties, and methods in any order?
 
-✓ [[Member Combinations]] — Can you generally use all the component’s attributes, properties, and methods in any combination?
+✓ [Member Combinations](Member-Combinations) — Can you generally use all the component’s attributes, properties, and methods in any combination?
 
-✓ [[Required Properties]] — Does the component avoid requiring properties to
+✓ [Required Properties](Required-Properties) — Does the component avoid requiring properties to
 be set unless absolutely necessary?
 
-✓ [[Exposed Methods]] — Can you programmatically trigger all of the component’s key functionality through events, rather than relying on user interaction?
+✓ [Exposed Methods](Exposed-Methods) — Can you programmatically trigger all of the component’s key functionality through events, rather than relying on user interaction?
 
-✓ [[Exposed Events]] — Does the component raise events for all key points in its use?
+✓ [Exposed Events](Exposed-Events) — Does the component raise events for all key points in its use?
 
-✓ [[Documented API]] — Does the component document its public API?
+✓ [Documented API](Documented-API) — Does the component document its public API?
 
 
 
 ## <a name="Performance"></a>Performance
 
-✓ [[Computational Performance]] — Generally speaking, does the component perform its core functions reasonably quickly?
+✓ [Computational Performance](Computational-Performance) — Generally speaking, does the component perform its core functions reasonably quickly?
 
-✓ [[Network Performance]] — If the component uses the network, does it do so efficiently?
+✓ [Network Performance](Network-Performance) — If the component uses the network, does it do so efficiently?
 
-✓ [[Render Performance]] — Is the component quick to get pixels on the screen when first loading and when updating?
+✓ [Render Performance](Render-Performance) — Is the component quick to get pixels on the screen when first loading and when updating?
 
-✓ [[Vector Graphics]] — Where possible and appropriate, are the component’s graphics in a scalable vector form?
+✓ [Vector Graphics](Vector-Graphics) — Where possible and appropriate, are the component’s graphics in a scalable vector form?
 
-✓ [[Progress Feedback]] — For long operations, does the component provide appropriate feedback?
+✓ [Progress Feedback](Progress-Feedback) — For long operations, does the component provide appropriate feedback?
 
 
 
 ## <a name="Localization"></a>Localization
 
-✓ [[Localizable Strings]] — Can text presented by the component be replaced for use in other languages?
+✓ [Localizable Strings](Localizable-Strings) — Can text presented by the component be replaced for use in other languages?
 
-✓ [[Date+Time Format]] — If the component accepts or renders dates and/or times, can you change the date/time format?
+✓ [Date+Time Format](Date+Time-Format) — If the component accepts or renders dates and/or times, can you change the date/time format?
 
-✓ [[Currency Format]] — If the component accepts or renders currency amounts, can you change the currency format?
+✓ [Currency Format](Currency-Format) — If the component accepts or renders currency amounts, can you change the currency format?
 
-✓ [[Right-to-Left]] — Can the component be configured to flip its presentation for use in right-to-left languages like Arabic and Hebrew?
+✓ [Right-to-Left](Right-to-Left) — Can the component be configured to flip its presentation for use in right-to-left languages like Arabic and Hebrew?
 
 
 
 ## <a name="Factoring"></a>Factoring
 
-✓ [[Base Class]] — If the component is a special case of another component, does it appropriately subclass from (or at least compose an instance of) that base class?
+✓ [Base Class](Base-Class) — If the component is a special case of another component, does it appropriately subclass from (or at least compose an instance of) that base class?
 
-✓ [[Composition]] — Does the component appropriately delegate responsibilities to existing standard components when possible?
+✓ [Composition](Composition) — Does the component appropriately delegate responsibilities to existing standard components when possible?
 
 ✓ [[Subclassable]] — Is the component subclassable?
 
-✓ [[Overridable Methods]] — Does the component provide internal methods for key functionality, such that a subclass can override those methods to refine their behavior?
+✓ [Overridable Methods](Overridable-Methods) — Does the component provide internal methods for key functionality, such that a subclass can override those methods to refine their behavior?
 
 
 
 ## <a name="Development"></a>Development
 
-✓ [[Purpose Statement]] — Does the component’s header comment begin with a short (ideally, single sentence) statement of the component’s purpose?
+✓ [Purpose Statement](Purpose-Statement) — Does the component’s header comment begin with a short (ideally, single sentence) statement of the component’s purpose?
 
-✓ [[Code Style Guide]] — Does the source code comply with a standard source code style guide?
+✓ [Code Style Guide](Code-Style-Guide) — Does the source code comply with a standard source code style guide?
 
-✓ [[Open License]] — If the component presents itself as open source, has it been assigned a standard form of a common open source license?
+✓ [Open License](Open-License) — If the component presents itself as open source, has it been assigned a standard form of a common open source license?
 
-✓ [[Clean Console]] — Does the component avoid writing to the debug console unless specifically requested to do so?
+✓ [Clean Console](Clean-Console) — Does the component avoid writing to the debug console unless specifically requested to do so?
 
-✓ [[Prefixed Name]] — Does the component have a name prefixed with a project name, element collection name, organization, or something with semantic meaning?
+✓ [Prefixed Name](Prefixed-Name) — Does the component have a name prefixed with a project name, element collection name, organization, or something with semantic meaning?
 
 
 

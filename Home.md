@@ -18,88 +18,88 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 
 ## <a name="DOM Presence"></a>DOM Presence
 
-✓ [[Plain Tag]] — Can you instantiate the component with just a plain tag (`<my-element>`) or a standard tag with an `is` attribute (`<input is="my-element">`)?
+✓ [Plain Tag](Plain-Tag) — Can you instantiate the component with just a plain tag (`<my-element>`) or a standard tag with an `is` attribute (`<input is="my-element">`)?
 
-✓ [[Host Independence]] — Can you use the component inside a wide range of host element types?
+✓ [Host Independence](Host-Independence) — Can you use the component inside a wide range of host element types?
 
-✓ [[Declared Semantics]] — Does the component expose its semantics by wrapping/extending a native element, or using ARIA roles, states, and properties? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
+✓ [Declared Semantics](Declared-Semantics) — Does the component expose its semantics by wrapping/extending a native element, or using ARIA roles, states, and properties? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
 
-✓ [[Meaningful Structure]] — Does the component's DOM structure reflect the meaningful relationship between elements, such that those relationships are clear to a user relying on an assistive device? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
+✓ [Meaningful Structure](Meaningful-Structure) — Does the component's DOM structure reflect the meaningful relationship between elements, such that those relationships are clear to a user relying on an assistive device? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
 
-✓ [[Labels]] — Are the component's significant elements labeled such that a user relying on an assistive device can understand what those elements are for? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
+✓ [Labels](Labels) — Are the component's significant elements labeled such that a user relying on an assistive device can understand what those elements are for? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
 
-✓ [[Local Effects]] — Does the component limit its effects to itself (or a designated target element)?
+✓ [Local Effects](Local-Effects) — Does the component limit its effects to itself (or a designated target element)?
 
-✓ [[Detached Instantiation]] — Can the component be instantiated without being part of the document?
+✓ [Detached Instantiation](Detached-Instantiation) — Can the component be instantiated without being part of the document?
 
-✓ [[Detachment]] — If the component is detached, does it stop listening to page events, and generally suspend non-essential tasks?
+✓ [Detachment](Detachment) — If the component is detached, does it stop listening to page events, and generally suspend non-essential tasks?
 
-✓ [[Reattachment]] — Can a detached component be added back to the page?
+✓ [Reattachment](Reattachment) — Can a detached component be added back to the page?
 
 
 
 ## <a name="Content"></a>Content
 
-✓ [[Children Visible]] — If the component is visible and given an initial set of children, are those children visible without any attributes, methods, event handlers, or styles required?
+✓ [Children Visible](Children-Visible) — If the component is visible and given an initial set of children, are those children visible without any attributes, methods, event handlers, or styles required?
 
-✓ [[Content Reprojection]] — Can you place a `<content>` element inside a component instance and have the component treat the reprojected content as if it were directly inside the component?
+✓ [Content Reprojection](Content-Reprojection) — Can you place a `<content>` element inside a component instance and have the component treat the reprojected content as if it were directly inside the component?
 
-✓ [[Content Changes]] — Will the component respond to runtime changes in its content (including reprojected content)?
+✓ [Content Changes](Content-Changes) — Will the component respond to runtime changes in its content (including reprojected content)?
 
-✓ [[Child Independence]] — Can you use the component with a wide range of child element types?
+✓ [Child Independence](Child-Independence) — Can you use the component with a wide range of child element types?
 
-✓ [[Auxiliary Content]] — Does the component permit the use of child elements that perform auxiliary functions?
+✓ [Auxiliary Content](Auxiliary-Content) — Does the component permit the use of child elements that perform auxiliary functions?
 
-✓ [[Back-End Independence]] — Can the component retrieve its content from a variety of a back-end services?
+✓ [Back-End Independence](Back-End-Independence) — Can the component retrieve its content from a variety of a back-end services?
 
 
 
 ## <a name="Interaction"></a>Interaction
 
-✓ [[Focusable]] — If the component is interactive, can you navigate to/through it with Tab and Shift+Tab? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
+✓ [Focusable](Focusable) — If the component is interactive, can you navigate to/through it with Tab and Shift+Tab? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
 
-✓ [[Keyboard Support]] — Can you use the basic aspects of component exclusively with the keyboard? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
+✓ [Keyboard Support](Keyboard-Support) — Can you use the basic aspects of component exclusively with the keyboard? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
 
-✓ [[Redundant Sound]] — If the component uses sound to communicate information,
+✓ [Redundant Sound](Redundant-Sound) — If the component uses sound to communicate information,
 does it also provide the same information another way? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
 
 
 
 ## <a name="Styling"></a>Styling
 
-✓ [[Presentable]] — If the component is instantiated with no explicit styling, is it reasonably attractive, such that someone could feel comfortable presenting it as is?
+✓ [Presentable](Presentable) — If the component is instantiated with no explicit styling, is it reasonably attractive, such that someone could feel comfortable presenting it as is?
 
-✓ [[Generic Styling]] — Generally speaking, is the component’s default appearance straightforward and subdued?
+✓ [Generic Styling](Generic-Styling) — Generally speaking, is the component’s default appearance straightforward and subdued?
 
-✓ [[Informational Animation]] — Does the component’s default styling only use animation to communicate visually what is happening, rather than for purely artistic effects?
+✓ [Informational Animation](Informational-Animation) — Does the component’s default styling only use animation to communicate visually what is happening, rather than for purely artistic effects?
 
-✓ [[Default Font]] — By default, does the component use the inherited font face, size, style, and weight?
+✓ [Default Font](Default-Font) — By default, does the component use the inherited font face, size, style, and weight?
 
-✓ [[Default Colors]] — By default, does the component make use of the inherited forecolor and backcolor?
+✓ [Default Colors](Default-Colors) — By default, does the component make use of the inherited forecolor and backcolor?
 
-✓ [[Focus Visible]] — Can you easily see when the component has focus? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
+✓ [Focus Visible](Focus-Visible) — Can you easily see when the component has focus? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
 
-✓ [[Redundant Color]] — If the component uses color to communicate information, does it also provide the same information another way? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
+✓ [Redundant Color](Redundant-Color) — If the component uses color to communicate information, does it also provide the same information another way? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
 
-✓ [[Size to Content]] — Does the component automatically size itself to contain its content by default?
+✓ [Size to Content](Size-to-Content) — Does the component automatically size itself to contain its content by default?
 
-✓ [[Stretch to Fit]] — If you stretch the component (e.g., with absolute positioning or CSS flex), do its elements appropriately stretch as well?
+✓ [Stretch to Fit](Stretch-to-Fit) — If you stretch the component (e.g., with absolute positioning or CSS flex), do its elements appropriately stretch as well?
 
-✓ [[Sufficient Contrast]] — Are labels, icons, etc. perceivable and usable by low vision users? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
+✓ [Sufficient Contrast](Sufficient-Contrast) — Are labels, icons, etc. perceivable and usable by low vision users? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
 
-✓ [[High Contrast]] — Is the component perceivable and usable when High Contrast Mode is enabled? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
+✓ [High Contrast](High-Contrast) — Is the component perceivable and usable when High Contrast Mode is enabled? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
 
-✓ [[Automatic Positioning]] — Does the component automatically calculate positions for its elements?
+✓ [Automatic Positioning](Automatic-Positioning) — Does the component automatically calculate positions for its elements?
 
-✓ [[Child Positioning]] — Can child elements be positioned relative to their container within the component?
+✓ [Child Positioning](Child-Positioning) — Can child elements be positioned relative to their container within the component?
 
-✓ [[Responsive]] — Does the component scale well to standard mobile, tablet, and desktop screen sizes?
+✓ [Responsive](Responsive) — Does the component scale well to standard mobile, tablet, and desktop screen sizes?
 
-✓ [[Magnification]] — Does the component render correctly when magnified? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
+✓ [Magnification](Magnification) — Does the component render correctly when magnified? ![Accessibility](https://raw.githubusercontent.com/wiki/webcomponents/gold-standard/resources/Universal%20Access%20Icon.png)
 
-✓ [[Style Recalc]] — Can you apply styles to a component instance even after it’s attached to the document?
+✓ [Style Recalc](Style-Recalc) — Can you apply styles to a component instance even after it’s attached to the document?
 
-✓ [[Size Recalc]] — If the component manually positions any subelements relative to its own size, does it appropriately recalc these positions when its own size changes?
+✓ [Size Recalc](Size-Recalc) — If the component manually positions any subelements relative to its own size, does it appropriately recalc these positions when its own size changes?
 
 
 

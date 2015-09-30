@@ -8,11 +8,11 @@ This list attempts to enumerate criteria for a component to meet that gold stand
 
 ## <a name="Loading"></a>Loading
 
-✓ [[Expressed Dependencies]] — Does the component import or otherwise load all of its own dependencies?
+✓ [Expressed Dependencies](Expressed-Dependencies) — Does the component import or otherwise load all of its own dependencies?
 
-✓ [[Load Order Independence]] — Can you load the component at any point?
+✓ [Load Order Independence](Load-Order-Independence) — Can you load the component at any point?
 
-✓ [[Relative Paths]] — Are all paths relative to required resources (images, etc.) relative to the component source?
+✓ [Relative Paths](Relative-Paths) — Are all paths relative to required resources (images, etc.) relative to the component source?
 
 
 

@@ -152,7 +152,7 @@ be set unless absolutely necessary?
 
 ✓ [Composition](Composition) — Does the component appropriately delegate responsibilities to existing standard components when possible?
 
-✓ [[Subclassable]] — Is the component subclassable?
+✓ [Subclassable](Subclassable) — Is the component subclassable?
 
 ✓ [Overridable Methods](Overridable-Methods) — Does the component provide internal methods for key functionality, such that a subclass can override those methods to refine their behavior?
 
